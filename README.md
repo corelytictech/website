@@ -61,7 +61,7 @@ The form on the site does **not** save anywhere until you complete this step.
 4. Under "Build and deployment" → Source, select **Deploy from a branch**.
 5. Branch: `main`, folder: `/ (root)` → **Save**.
 6. Wait 1–2 minutes. GitHub will show your live URL, e.g.
-   `https://yourusername.github.io/corelytic-website/`.
+   `https://corelytictech.github.io/website/`.
 
 ### Using a custom domain (optional)
 If you later buy a domain, add a `CNAME` file at the repo root containing
