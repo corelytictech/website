@@ -1,6 +1,6 @@
 # Corelytic Technologies — SEO & Marketing Plan
 
-Live site: https://akashdataanalyst.github.io/corelytic-website/
+Live site: https://corelytictech.github.io/website/
 
 ## 1. On-page SEO (done inside the website)
 
@@ -61,6 +61,6 @@ Off-page SEO is about **other websites and platforms trusting and linking to you
 - Track the contact-form submit and WhatsApp button clicks as conversions
 
 ## 4. Future-ready structure
-- When you buy a domain (e.g. `corelytic.in`): add a `CNAME` file, then find-and-replace `akashdataanalyst.github.io/corelytic-website` with the new domain in all files (canonical, sitemap, robots, schema).
+- When you buy a domain (e.g. `corelytic.in`): add a `CNAME` file, then find-and-replace `corelytictech.github.io/website` with the new domain in all files (canonical, sitemap, robots, schema).
 - Shared styles/scripts for service & industry pages live in `assets/sections.css` and `assets/sections.js`.
 - Add a `blog/` folder for articles; link each article to the relevant service page.
