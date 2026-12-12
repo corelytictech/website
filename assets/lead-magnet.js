@@ -156,7 +156,7 @@
       sec.querySelector('.lm-actions').style.display = 'none';
       sec.querySelector('#lmCall').classList.add('open');
     } catch (e) {
-      setMsg('Download failed — please email gridcellsolutions@gmail.com and we will send it to you.', true);
+      setMsg('Download failed — please email corelytic.tech@gmail.com and we will send it to you.', true);
     }
   }
 
@@ -236,7 +236,7 @@
       setMsg('Thank you! We will call you on ' + phone + ' within one business day.');
       if (window.CorelyticAnalytics) window.CorelyticAnalytics.track('callback_request', { label: PDF_TITLE, page: location.pathname });
     } catch (err) {
-      setMsg('Could not send your number. Please WhatsApp us at +91 73009 63326.', true);
+      setMsg('Could not send your number. Please WhatsApp us at +91 82183 63108.', true);
       btn.disabled = false; btn.textContent = 'Yes, call me';
     }
   });
