@@ -213,7 +213,7 @@ form.addEventListener('submit', async (e) => {
     if (window.CorelyticFestive) window.CorelyticFestive.celebrate();
     if (window.CorelyticAnalytics) window.CorelyticAnalytics.track('form_submit', { label: payload.service || 'contact', page: payload.page });
   } catch (err) {
-    statusEl.textContent = 'Something went wrong. Please email us directly at gridcellsolutions@gmail.com.';
+    statusEl.textContent = 'Something went wrong. Please email us directly at corelytic.tech@gmail.com.';
     statusEl.className = 'form-status error';
   } finally {
     submitBtn.disabled = false;
