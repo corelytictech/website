@@ -27,7 +27,7 @@
   const path = location.pathname;
   const key = /\/services\/erpnext\.html$/.test(path) ? 'erpnext'
             : /\/services\/zoho\.html$/.test(path) ? 'zoho'
-            : /\/corelytic-website\/?$|\/index\.html$|\/industries\//.test(path) ? 'erp'
+            : /^\/$|\/(corelytic-)?website\/?$|\/index\.html$|\/industries\//.test(path) ? 'erp'
             : null;
   const contact = document.getElementById('contact');
   if (!key || !contact) return;
