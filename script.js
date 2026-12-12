@@ -64,7 +64,7 @@ if (yearEl) yearEl.textContent = new Date().getFullYear();
 // 4. Contact form -> Google Apps Script -> Google Sheet
 //    Deploy /google-apps-script/Code.gs as a Web App (see README.md) and paste the URL below.
 const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz05EYySBHhffLOV7Ehs19Hz8R-ymxAXdHS1yJusLsjlC_Xu_I0GItKswh4_BnI0UU/exec';
-const CONTACT_EMAIL = 'gridcellsolutions@gmail.com';
+const CONTACT_EMAIL = 'corelytic.tech@gmail.com';
 
 const form = document.getElementById('contactForm');
 const statusEl = document.getElementById('formStatus');
